@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lerntaler – Privacy policy</title>
-<meta name="description" content="Privacy policy for the Lerntaler app (iPhone, iPad).">
+<meta name="description" content="Privacy policy for the Lerntaler app (iPhone, iPad, Android).">
 <link rel="stylesheet" href="../../assets/site.css">
 <link rel="icon" href="../../assets/favicon.png">
 <link rel="alternate" hreflang="de" href="../datenschutz.html">
@@ -16,8 +16,8 @@
 </header>
 <main>
   <h1>Privacy policy</h1>
-  <p class="muted">for the app “Lerntaler – Chores &amp; Rewards” (iPhone, iPad) and this website ·
-  Last updated: <!-- STAND -->14 November 2026</p>
+  <p class="muted">for the app “Lerntaler – Chores &amp; Rewards” (iPhone, iPad, Android) and this website ·
+  Last updated: <!-- STAND -->28 November 2026</p>
   <p class="small muted">This is a translation for convenience. The <a href="../datenschutz.html" lang="de">German
   version</a> is authoritative.</p>
 
@@ -26,8 +26,10 @@
     several devices, you use the family account, which is part of the “Lerntaler Plus” subscription: the family is
     then stored in your own iCloud with Apple and shared with the devices you connect. There is no server of my own
     and no separate sign-in; I have no access to this data and do not receive it. Photos are additionally end-to-end
-    encrypted. Children do not have an account of their own. There are no ads, no tracking and no analytics. I only
-    receive data if you send me an email.</p>
+    encrypted. On Android, where there is no iCloud, the family account connects the devices via the Lerntaler
+    mailbox, which I operate: all content is end-to-end encrypted on the device and I cannot read it (section 4a).
+    Children do not have an account of their own. There are no ads, no tracking and no analytics. I only receive
+    readable data if you send me an email or take out a subscription via Google Play (section 6a).</p>
   </div>
 
   <h2>1. Controller</h2>
@@ -52,14 +54,18 @@
   <p>Like all app data, this data is part of the device backup (iCloud backup or backup on a computer) if you use it
   in the iOS settings; Apple’s terms apply. The photo key and recovery code, however, are kept in the keychain of
   this device only and are not backed up.</p>
+  <p>On Android, the same applies to the backup in your Google account if you use it in the Android settings; Google’s
+  terms apply. The recovery code and the access to the Lerntaler mailbox are kept in the device’s protected key store
+  (Android Keystore) and are not backed up.</p>
   <p>I have no access to this data; I neither receive nor process it. The app stores it on your device because this
   is strictly necessary for the function you requested (§ 25(2) no. 2 TDDDG).</p>
   <p>The app only uses the camera and photo library when you take or choose a photo yourself or scan a QR code to
   connect a device. The app only asks for this permission during setup by the parents or behind the parent PIN; the
-  children’s area never asks for permissions. Face ID is optional and checked by the operating system; the app
-  receives no biometric data. The microphone is not used.</p>
+  children’s area never asks for permissions. On Android, you choose photos with the system photo picker; the app
+  gets no access to your whole photo library. Face ID or unlocking with fingerprint or face on Android is optional
+  and checked by the operating system; the app receives no biometric data. The microphone is not used.</p>
 
-  <h2>4. Family account via iCloud (several devices, Lerntaler Plus)</h2>
+  <h2>4. Family account via iCloud (iPhone and iPad, several devices, Lerntaler Plus)</h2>
   <p>If you want to use Lerntaler on several devices, you subscribe to “Lerntaler Plus” and can choose to connect
   the family to iCloud (parent area → Settings → Devices &amp; account → “Connect with iCloud”). Then:</p>
   <ul>
@@ -122,14 +128,72 @@
       your iCloud storage.</li>
   </ul>
 
+  <h2 id="android">4a. Family account on Android (Lerntaler mailbox)</h2>
+  <p>Android devices have no iCloud. There, the family account, also part of “Lerntaler Plus”, connects the devices
+  via the <strong>Lerntaler mailbox</strong>, a small service that I operate (parent area → Settings → Devices &amp;
+  account → “Create family account”). You connect further devices with a QR code or the recovery code. The following
+  applies:</p>
+  <ul>
+    <li><strong>End-to-end encrypted:</strong> The app encrypts all family data (as listed in section 4, including
+      device names and subscription status) and all photos on the device (AES-256-GCM) before they reach the mailbox.
+      The key is derived from the recovery code and exists only on your family’s devices. I cannot read the content;
+      the mailbox only stores and distributes encrypted envelopes.</li>
+    <li><strong>What the mailbox stores in readable form:</strong> a random family identifier; a lookup value and a
+      check value (hash) of the recovery code, not the code itself; per device a random identifier, the role (parent or
+      child device), a check value of the device access, the notification token (section 5) and the times of creation
+      and last contact; the number, order and size of the encrypted entries and photos, including the photos’ expiry
+      date; pairing codes only as a check value and for at most 15 minutes. There are no names, no email address, no
+      password and no phone number.</li>
+    <li><strong>IP addresses:</strong> When a device connects, Cloudflare necessarily processes its IP address. The
+      mailbox does not store it. To protect against abuse, it counts requests per address only as a non-reversible
+      check value (HMAC with a secret key) and deletes these counters after one hour at the latest. Service logs are
+      switched off.</li>
+    <li><strong>Service provider:</strong> The mailbox runs at Cloudflare, Inc., 101 Townsend St., San Francisco,
+      CA 94107, USA, as a processor (Art. 28 GDPR; Cloudflare’s data processing agreement). The database and photo
+      storage are located in the EU. Requests are answered by the nearest Cloudflare data centre, which may be outside
+      the EU when travelling. Cloudflare is certified under the EU-US Data Privacy Framework (for Switzerland: the
+      Swiss-U.S. Data Privacy Framework); transfers to the USA are based on this and on standard contractual
+      clauses.</li>
+    <li><strong>Legal bases:</strong> as in section 4 – your data as a parent to perform the user agreement (Art. 6(1)(b)
+      GDPR), your children’s data on the basis of legitimate interests (Art. 6(1)(f) GDPR) with the interests and
+      safeguards described there. Protection against abuse (counting requests) is based on my legitimate interest in
+      secure operation (Art. 6(1)(f) GDPR).</li>
+    <li><strong>Recovery code:</strong> Anyone who knows it can load and read the family on a new device. Keep it safe
+      and do not share it. I can neither see nor restore it.</li>
+  </ul>
+  <p>How long data stays in the mailbox:</p>
+  <ul>
+    <li><em>“Delete family account”</em> (Settings → Devices &amp; account) immediately deletes all entries, photos and
+      pairing codes. The device identifiers remain for another 30 days so that the other devices learn that the family
+      was deleted; they are then deleted too. The data on the devices is kept.</li>
+    <li><em>Removing a device, “Disconnect this device”, “Leave family”:</em> the device’s record including its
+      notification token is deleted immediately.</li>
+    <li><em>Task photos</em> are deleted automatically after the chosen period (30 days by default), reminder and avatar
+      photos when you delete them.</li>
+    <li><em>Automatically:</em> if no device of the family has reached the mailbox for twelve months, the family is
+      deleted with everything.</li>
+    <li><em>End of Lerntaler Plus:</em> syncing pauses as with iCloud; the encrypted data remains in the mailbox until it
+      is deleted or until the automatic deletion after twelve months without device contact.</li>
+  </ul>
+
   <h2>5. Notifications</h2>
   <p>With a family account, parent devices receive short notices such as “New task to approve” or “New reward
   request”, and children’s devices receive notices such as “Task approved” or “Redemption confirmed”, if notifications
-  are allowed. For this, iCloud informs the connected devices of new entries with a silent notification via Apple.
+  are allowed. <strong>iPhone and iPad:</strong> For this, iCloud informs the connected devices of new entries with a silent notification via Apple.
   The app then reads the news from iCloud itself and shows a notification on the device; the notices contain no
   children’s names. I receive no device token and no content, and no third-party push service is involved. iOS
   delivers silent notifications without guarantee, often with a delay. Notifications can be turned off at any time
   in the iOS settings.</p>
+  <p><strong>Android:</strong> If you allow notifications, the app registers a notification token of Firebase Cloud
+  Messaging (FCM), a Google service, with the mailbox. After every change, the mailbox sends the family’s other devices
+  an <em>empty</em> signal through it; the app then fetches the news itself in encrypted form and shows the
+  notification on the device. Google receives the token, the time and technical device data, but no content and no
+  names. For this, the Android app contains the Firebase library for notifications, which registers with Google using
+  an installation identifier; Firebase Analytics and other Firebase services are not included. Google (Google LLC,
+  USA, or Google Ireland Limited) acts as a processor under the Firebase data processing terms; Google LLC is
+  certified under the EU-US Data Privacy Framework, and standard contractual clauses apply in addition. The legal
+  basis is, as in section 4, Art. 6(1)(b) or (f) GDPR. Notifications can be turned off at any time in the Android
+  settings.</p>
   <p>Task reminders and the end of a timer are scheduled locally on the device; no data is transferred for
   them.</p>
 
@@ -142,11 +206,25 @@
   under its own responsibility. The app checks on the device via StoreKit whether a subscription exists. From Apple I
   only receive aggregated sales figures, but no names, contact details or payment details.</p>
 
+  <h2 id="google-play">6a. Google Play and Google</h2>
+  <p>The Android version is distributed through Google Play. Google is responsible for downloads, updates and ratings;
+  <a href="https://policies.google.com/privacy?hl=en-GB">Google’s privacy policy</a> applies. “Rate Lerntaler” opens
+  the Google Play rating. Google provides me with aggregated statistics and, if you have agreed to share usage and
+  diagnostics data, crash reports without names.</p>
+  <p>On Android, you buy “Lerntaler Plus” through Google Play. Google handles payment, the free trial, cancellation and
+  refunds; I do not receive payment details. Unlike with Apple, on Google Play I am your contractual partner, and
+  Google acts as my agent. For each purchase Google therefore provides me with order data such as the order number,
+  product, price, country and status. I use it to manage the subscription, for example for refunds (Art. 6(1)(b)
+  GDPR), and keep it as long as tax and commercial law require (Art. 6(1)(c) GDPR; up to ten years). The app checks on
+  the device with Google Play whether a subscription exists; a parent device stores the confirmed status encrypted in
+  the family account so that Plus applies to all of the family’s devices (section 4a).</p>
+
   <h2 id="contact">7. Feedback by email</h2>
   <p>“Send feedback” (parent area → Settings → App) opens your own email app with a prepared message to me that
-  contains the app version and iOS version; it is only sent when you tap Send yourself. If you write to me this way
+  contains the app version and the iOS or Android version; it is only sent when you tap Send yourself. If you write to me this way
   or directly by email, you send me your email address, the content and, where applicable, this information. Apart
-  from Apple’s statistics (section 6), this is the only way I receive data. I use it only to reply (Art. 6(1)(b) or
+  from the statistics provided by Apple and Google, the Google Play order data (sections 6 and 6a) and the technical
+  mailbox data listed in section 4a, this is the only way I receive data. I use it only to reply (Art. 6(1)(b) or
   (f) GDPR) and delete it once the matter is closed and no retention obligation applies. Please do not send photos
   of your children by email.</p>
 
@@ -165,7 +243,11 @@
 
   <h2>9. No sharing</h2>
   <p>I do not sell data or use it for advertising. Lerntaler contains no ads, no tracking, no analytics and no
-  third-party components (SDKs) that collect data. There is no automated decision-making and no profiling.</p>
+  third-party components (SDKs) for advertising or tracking. On Android, the app contains two Google libraries with
+  network traffic: the Firebase library for notifications (section 5) and ML Kit for recognising QR codes when
+  connecting a device. ML Kit analyses the camera image on the device only; Google may receive technical usage and
+  diagnostics data (such as device model, app version, errors and performance) without image content, for which
+  Google itself is responsible. The Android advertising ID is blocked. There is no automated decision-making and no profiling.</p>
 
   <h2>10. Your rights</h2>
   <p>In the parent area, parents can delete individual photos, reset content, export data, remove devices, leave the
@@ -173,7 +255,9 @@
   emails, you also have the right of access, rectification, erasure, restriction of processing, data portability
   and objection (Art. 15 to 21 GDPR). An email to <a href="mailto:hankanton.apps@gmx.de">hankanton.apps@gmx.de</a>
   is enough. You manage the data in your iCloud yourself in the app and in the iOS settings; for iCloud itself,
-  Apple is your point of contact.</p>
+  Apple is your point of contact. You delete the data in the Lerntaler mailbox (Android) with “Delete family
+  account”; since I cannot read the content, a request for access can only cover the technical data listed in
+  section 4a. You have the content on your devices and can export it there.</p>
   <div class="card">
     <p><strong>Right to object.</strong> Where I process data on the basis of legitimate interests (Art. 6(1)(f)
     GDPR) – this concerns feedback by email, the operation of this website and, to the extent attributed to me, the
@@ -187,7 +271,8 @@
 
   <h2 id="children">11. Explained for children</h2>
   <p>Lerntaler stores your name or nickname, your tasks, your coins and your wishes. Only your family and the devices
-  your parents connected can see them. If several devices are connected, everything is kept in your parents’ iCloud.
+  your parents connected can see them. If several devices are connected, everything is kept in your parents’ iCloud or, on Android, encrypted in the
+  Lerntaler mailbox, which only your family’s devices can read.
   Nobody else can write to you here, and there are no ads. Photos are optional. They are encrypted so that only your
   family’s devices can show them. If there is something you don’t want or you have a question, tell your parents –
   they can change or delete everything.</p>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lerntaler – Datenschutzerklärung</title>
-<meta name="description" content="Datenschutzerklärung für die App Lerntaler (iPhone, iPad).">
+<meta name="description" content="Datenschutzerklärung für die App Lerntaler (iPhone, iPad, Android).">
 <link rel="stylesheet" href="../assets/site.css">
 <link rel="icon" href="../assets/favicon.png">
 <link rel="alternate" hreflang="en-GB" href="en/privacy.html">
@@ -16,16 +16,19 @@
 </header>
 <main>
   <h1>Datenschutzerklärung</h1>
-  <p class="muted">für die App „Lerntaler – Lernen &amp; Belohnen“ (iPhone, iPad) und diese Webseite ·
-  Stand: <!-- STAND -->14. November 2026</p>
+  <p class="muted">für die App „Lerntaler – Lernen &amp; Belohnen“ (iPhone, iPad, Android) und diese Webseite ·
+  Stand: <!-- STAND -->28. November 2026</p>
 
   <div class="card">
     <p><strong>Kurz gesagt:</strong> Ohne Familienkonto bleiben alle Daten auf Ihrem Gerät. Wer mehrere Geräte
     verbinden möchte, nutzt das Familienkonto, das zum Abo „Lerntaler Plus“ gehört: Die Familie liegt dann in Ihrer
     eigenen iCloud bei Apple und wird mit den Geräten geteilt, die Sie verbinden. Einen eigenen Server und eine eigene
     Anmeldung gibt es nicht; ich habe auf diese Daten keinen Zugriff und erhalte sie nicht. Fotos werden zusätzlich
-    Ende-zu-Ende verschlüsselt. Kinder haben kein eigenes Konto. Es gibt keine Werbung, kein Tracking und keine
-    Analysedienste. Daten erhalte ich nur, wenn Sie mir eine E-Mail schreiben.</p>
+    Ende-zu-Ende verschlüsselt. Auf Android, wo es kein iCloud gibt, verbindet das Familienkonto die Geräte über den
+    Lerntaler-Briefkasten, den ich betreibe: Alle Inhalte werden auf dem Gerät Ende-zu-Ende verschlüsselt, ich kann sie
+    nicht lesen (Abschnitt 4a). Kinder haben kein eigenes Konto. Es gibt keine Werbung, kein Tracking und keine
+    Analysedienste. Lesbare Daten erhalte ich nur, wenn Sie mir eine E-Mail schreiben oder ein Abo über Google Play
+    abschließen (Abschnitt 6a).</p>
   </div>
 
   <h2>1. Verantwortlicher</h2>
@@ -50,16 +53,21 @@
   <p>Wie alle App-Daten sind diese Daten Teil der Gerätesicherung (iCloud-Backup oder Sicherung am Computer), wenn
   Sie diese in den iOS-Einstellungen nutzen; dafür gelten die Bedingungen von Apple. Fotoschlüssel und
   Wiederherstellungscode liegen dagegen im Schlüsselbund nur dieses Geräts und werden nicht mitgesichert.</p>
+  <p>Auf Android gilt das entsprechend für die Sicherung im Google-Konto, wenn Sie sie in den Android-Einstellungen
+  nutzen; dafür gelten die Bedingungen von Google. Wiederherstellungscode und Zugang zum Lerntaler-Briefkasten liegen
+  im geschützten Schlüsselspeicher des Geräts (Android Keystore) und werden nicht mitgesichert.</p>
   <p>Auf diese Daten habe ich keinen Zugriff; ich erhalte sie nicht und verarbeite sie nicht. Die App speichert sie
   auf Ihrem Gerät, weil das für die von Ihnen gewünschte Funktion unbedingt erforderlich ist (§ 25 Abs. 2 Nr. 2
   TDDDG).</p>
   <p>Kamera und Fotomediathek nutzt die App nur, wenn Sie selbst ein Foto aufnehmen oder auswählen oder einen
   QR-Code zum Verbinden eines Geräts scannen. Die Erlaubnis dafür fragt die App nur bei der Einrichtung durch die
-  Eltern oder hinter der Eltern-PIN ab; der Kinderbereich fragt nie nach Berechtigungen. Face ID ist optional und
-  wird vom Betriebssystem geprüft; die App erhält dabei keine biometrischen Daten. Das Mikrofon wird nicht
+  Eltern oder hinter der Eltern-PIN ab; der Kinderbereich fragt nie nach Berechtigungen. Auf Android wählen Sie Fotos
+  über die Fotoauswahl des Systems aus; die App erhält keinen Zugriff auf Ihre ganze Fotosammlung. Face ID bzw. das
+  Entsperren per Fingerabdruck oder Gesicht unter Android ist optional und wird vom Betriebssystem geprüft; die App
+  erhält dabei keine biometrischen Daten. Das Mikrofon wird nicht
   verwendet.</p>
 
-  <h2>4. Familienkonto über iCloud (mehrere Geräte, Lerntaler Plus)</h2>
+  <h2>4. Familienkonto über iCloud (iPhone und iPad, mehrere Geräte, Lerntaler Plus)</h2>
   <p>Wer Lerntaler auf mehreren Geräten nutzen möchte, schließt das Abo „Lerntaler Plus“ ab und verbindet die
   Familie freiwillig mit iCloud (Elternbereich → Einstellungen → Geräte &amp; Konto → „Mit iCloud verbinden“).
   Dann gilt:</p>
@@ -128,14 +136,74 @@
       Verwaltung des iCloud-Speichers löschen.</li>
   </ul>
 
+  <h2 id="android">4a. Familienkonto auf Android (Lerntaler-Briefkasten)</h2>
+  <p>Auf Android-Geräten gibt es kein iCloud. Dort verbindet das Familienkonto, ebenfalls Teil von „Lerntaler
+  Plus“, die Geräte über den <strong>Lerntaler-Briefkasten</strong>, einen kleinen Dienst, den ich betreibe
+  (Elternbereich → Einstellungen → Geräte &amp; Konto → „Familienkonto anlegen“). Weitere Geräte verbinden Sie per
+  QR-Code oder mit dem Wiederherstellungscode. Dann gilt:</p>
+  <ul>
+    <li><strong>Ende-zu-Ende verschlüsselt:</strong> Alle Familiendaten (wie in Abschnitt 4 aufgezählt, einschließlich
+      Gerätenamen und Abo-Status) und alle Fotos verschlüsselt die App auf dem Gerät (AES-256-GCM), bevor sie den
+      Briefkasten erreichen. Der Schlüssel wird aus dem Wiederherstellungscode abgeleitet und liegt nur auf den Geräten
+      Ihrer Familie. Ich kann die Inhalte nicht lesen; der Briefkasten speichert und verteilt nur verschlüsselte
+      Umschläge.</li>
+    <li><strong>Was der Briefkasten lesbar speichert:</strong> eine zufällige Kennung der Familie; eine Suchkennung und
+      einen Prüfwert (Hash) des Wiederherstellungscodes, nicht den Code selbst; je Gerät eine zufällige Kennung, die
+      Rolle (Eltern- oder Kindergerät), einen Prüfwert des Gerätezugangs, das Mitteilungs-Token (Abschnitt 5) sowie
+      die Zeitpunkte von Anlage und letztem Kontakt; Anzahl, Reihenfolge und Größe der verschlüsselten Einträge und
+      Fotos samt Ablaufdatum der Fotos; Kopplungscodes nur als Prüfwert und höchstens 15 Minuten lang. Es gibt keine
+      Namen, keine E-Mail-Adresse, kein Passwort und keine Telefonnummer.</li>
+    <li><strong>IP-Adressen:</strong> Beim Zugriff verarbeitet Cloudflare technisch bedingt die IP-Adresse des Geräts.
+      Der Briefkasten speichert sie nicht. Zum Schutz vor Missbrauch zählt er Anfragen je Adresse nur als nicht
+      umkehrbaren Prüfwert (HMAC mit geheimem Schlüssel) und löscht diese Zähler nach spätestens einer Stunde.
+      Protokolle (Logs) des Dienstes sind abgeschaltet.</li>
+    <li><strong>Dienstleister:</strong> Der Briefkasten läuft bei Cloudflare, Inc., 101 Townsend St., San Francisco,
+      CA 94107, USA, als Auftragsverarbeiter (Art. 28 DSGVO; Datenverarbeitungsvertrag von Cloudflare). Datenbank und
+      Fotospeicher liegen in der EU. Die Anfragen beantwortet das jeweils nächstgelegene Rechenzentrum von Cloudflare,
+      auf Reisen auch außerhalb der EU. Cloudflare ist nach dem EU-US Data Privacy Framework (für die Schweiz: Swiss-U.S.
+      Data Privacy Framework) zertifiziert; Übermittlungen in die USA stützen sich darauf und auf
+      Standardvertragsklauseln.</li>
+    <li><strong>Rechtsgrundlagen:</strong> wie in Abschnitt 4 – Ihre Daten als Elternteil zur Erfüllung des
+      Nutzungsvertrags (Art. 6 Abs. 1 lit. b DSGVO), die Daten Ihrer Kinder auf Grundlage berechtigter Interessen
+      (Art. 6 Abs. 1 lit. f DSGVO) mit den dort beschriebenen Interessen und Schutzmaßnahmen. Der Schutz vor Missbrauch
+      (Zählen von Anfragen) beruht auf meinem berechtigten Interesse an einem sicheren Betrieb (Art. 6 Abs. 1 lit. f
+      DSGVO).</li>
+    <li><strong>Wiederherstellungscode:</strong> Wer ihn kennt, kann die Familie auf ein neues Gerät laden und lesen.
+      Bewahren Sie ihn sicher auf und geben Sie ihn nicht weiter. Ich kann ihn weder einsehen noch wiederherstellen.</li>
+  </ul>
+  <p>Wie lange die Daten im Briefkasten bleiben:</p>
+  <ul>
+    <li><em>„Familienkonto löschen“</em> (Einstellungen → Geräte &amp; Konto) löscht sofort alle Einträge, Fotos und
+      Kopplungscodes. Die Gerätekennungen bleiben noch 30 Tage, damit die anderen Geräte erfahren, dass die Familie
+      gelöscht wurde; danach werden auch sie gelöscht. Die Daten auf den Geräten bleiben erhalten.</li>
+    <li><em>Gerät entfernen, „Dieses Gerät trennen“, „Familie verlassen“:</em> Der Eintrag des Geräts samt
+      Mitteilungs-Token wird sofort gelöscht.</li>
+    <li><em>Aufgabenfotos</em> werden nach der gewählten Frist (Standard 30 Tage) automatisch gelöscht, Erinnerungs-
+      und Avatarfotos, wenn Sie sie löschen.</li>
+    <li><em>Automatisch:</em> Hat zwölf Monate lang kein Gerät der Familie den Briefkasten erreicht, wird die Familie
+      mit allem gelöscht.</li>
+    <li><em>Ende von Lerntaler Plus:</em> Der Abgleich ruht wie bei iCloud; die verschlüsselten Daten bleiben bis zur
+      Löschung oder bis zur automatischen Löschung nach zwölf Monaten ohne Gerätekontakt im Briefkasten.</li>
+  </ul>
+
   <h2>5. Mitteilungen</h2>
   <p>Mit Familienkonto bekommen Elterngeräte kurze Hinweise wie „Neue Aufgabe zur Freigabe“ oder „Neuer
   Einlösungswunsch“, Kindergeräte Hinweise wie „Aufgabe freigegeben“ oder „Einlösung bestätigt“, wenn Mitteilungen
-  erlaubt sind. Dafür meldet iCloud den verbundenen Geräten neue Einträge als stille Benachrichtigung über Apple.
+  erlaubt sind. <strong>iPhone und iPad:</strong> Dafür meldet iCloud den verbundenen Geräten neue Einträge als stille Benachrichtigung über Apple.
   Die App liest die Neuigkeit dann selbst aus iCloud und zeigt auf dem Gerät eine Mitteilung an; die Hinweise
   enthalten keine Namen von Kindern. Ich erhalte dabei kein Geräte-Token und keine Inhalte, und es ist kein
   Push-Dienst Dritter beteiligt. Stille Benachrichtigungen stellt iOS ohne Garantie zu, oft mit Verzögerung.
   Mitteilungen lassen sich jederzeit in den iOS-Einstellungen abschalten.</p>
+  <p><strong>Android:</strong> Erlauben Sie Mitteilungen, meldet die App beim Briefkasten ein Mitteilungs-Token von
+  Firebase Cloud Messaging (FCM), einem Dienst von Google. Nach jeder Änderung schickt der Briefkasten den übrigen
+  Geräten der Familie darüber ein <em>inhaltsleeres</em> Signal; die App holt die Neuigkeit dann selbst verschlüsselt
+  ab und zeigt die Mitteilung auf dem Gerät an. Google erhält dabei das Token, den Zeitpunkt und technische
+  Gerätedaten, aber keine Inhalte und keine Namen. Dafür enthält die Android-App die Firebase-Bibliothek für
+  Mitteilungen, die sich bei Google mit einer Installationskennung anmeldet; Firebase Analytics oder andere
+  Firebase-Dienste sind nicht enthalten. Google (Google LLC, USA, bzw. Google Ireland Limited) handelt dabei als
+  Auftragsverarbeiter nach den Firebase-Datenverarbeitungsbedingungen; Google LLC ist nach dem EU-US Data Privacy
+  Framework zertifiziert, ergänzend gelten Standardvertragsklauseln. Rechtsgrundlage ist wie in Abschnitt 4 Art. 6
+  Abs. 1 lit. b bzw. lit. f DSGVO. Mitteilungen lassen sich jederzeit in den Android-Einstellungen abschalten.</p>
   <p>Erinnerungen an Aufgaben und das Ende eines Timers plant die App lokal auf dem Gerät; dafür werden keine Daten
   übertragen.</p>
 
@@ -150,12 +218,28 @@
   ab. Von Apple erhalte ich nur zusammengefasste Verkaufszahlen, aber keine Namen, Kontaktdaten oder
   Zahlungsdaten.</p>
 
+  <h2 id="google-play">6a. Google Play und Google</h2>
+  <p>Die Android-Fassung wird über Google Play bereitgestellt. Für Download, Updates und Bewertungen ist Google
+  verantwortlich; es gilt die <a href="https://policies.google.com/privacy?hl=de">Datenschutzerklärung von Google</a>.
+  Über „Lerntaler bewerten“ öffnet die App die Bewertung von Google Play. Google stellt mir zusammengefasste
+  Statistiken und, wenn Sie der Weitergabe von Nutzungs- und Diagnosedaten zugestimmt haben, Absturzberichte ohne
+  Namen zur Verfügung.</p>
+  <p>„Lerntaler Plus“ kaufen Sie auf Android über Google Play. Bezahlung, kostenloser Testzeitraum, Kündigung und
+  Erstattung wickelt Google ab; Zahlungsdaten erhalte ich nicht. Anders als bei Apple bin bei Google Play ich Ihr
+  Vertragspartner, Google handelt als mein Vertreter. Zu jedem Kauf stellt Google mir deshalb Bestelldaten bereit,
+  etwa Bestellnummer, Produkt, Preis, Land und Status. Ich nutze sie zur Abwicklung des Abos, etwa bei Erstattungen
+  (Art. 6 Abs. 1 lit. b DSGVO), und bewahre sie auf, soweit Steuer- und Handelsrecht das verlangen (Art. 6 Abs. 1
+  lit. c DSGVO; bis zu zehn Jahre). Ob ein Abo besteht, fragt die App auf dem Gerät bei Google Play ab; den bestätigten
+  Stand legt ein Elterngerät verschlüsselt im Familienkonto ab, damit Plus für alle Geräte der Familie gilt
+  (Abschnitt 4a).</p>
+
   <h2 id="kontakt">7. Rückmeldungen per E-Mail</h2>
   <p>„Feedback senden“ (Elternbereich → Einstellungen → App) öffnet Ihr eigenes E-Mail-Programm mit einer
-  vorbereiteten Nachricht an mich, in der App-Version und iOS-Version stehen; abgeschickt wird sie erst, wenn Sie
+  vorbereiteten Nachricht an mich, in der App-Version und die Version von iOS bzw. Android stehen; abgeschickt wird sie erst, wenn Sie
   selbst auf Senden tippen. Wer mir so oder direkt per E-Mail schreibt, übermittelt mir seine E-Mail-Adresse, den
-  Inhalt und gegebenenfalls diese Angaben. Abgesehen von den Statistiken von Apple (Abschnitt 6) ist das der einzige
-  Weg, auf dem ich Daten erhalte. Ich nutze sie nur zur Beantwortung (Art. 6 Abs. 1 lit. b bzw. f DSGVO) und lösche
+  Inhalt und gegebenenfalls diese Angaben. Abgesehen von den Statistiken von Apple und Google, den Bestelldaten von
+  Google Play (Abschnitte 6 und 6a) und den in Abschnitt 4a genannten technischen Daten des Briefkastens ist das der
+  einzige Weg, auf dem ich Daten erhalte. Ich nutze sie nur zur Beantwortung (Art. 6 Abs. 1 lit. b bzw. f DSGVO) und lösche
   sie, wenn das Anliegen erledigt ist und keine Aufbewahrungspflicht besteht. Bitte schicken Sie keine Fotos Ihrer
   Kinder per E-Mail.</p>
 
@@ -174,7 +258,11 @@
 
   <h2>9. Keine Weitergabe</h2>
   <p>Ich verkaufe keine Daten und nutze sie nicht für Werbung. Lerntaler enthält keine Werbung, kein Tracking,
-  keine Analysedienste und keine Bausteine Dritter (SDKs), die Daten sammeln. Es findet keine automatisierte
+  keine Analysedienste und keine Bausteine Dritter (SDKs) für Werbung oder Tracking. Auf Android enthält die App
+  zwei Bibliotheken von Google mit Datenverkehr: die Firebase-Bibliothek für Mitteilungen (Abschnitt 5) und ML Kit
+  für das Erkennen von QR-Codes beim Verbinden eines Geräts. ML Kit wertet das Kamerabild nur auf dem Gerät aus;
+  Google kann dabei technische Nutzungs- und Diagnosedaten (etwa Gerätemodell, App-Version, Fehler und Leistung)
+  ohne Bildinhalte erhalten, für die Google selbst verantwortlich ist. Die Werbe-ID von Android ist gesperrt. Es findet keine automatisierte
   Entscheidungsfindung und kein Profiling statt.</p>
 
   <h2>10. Ihre Rechte</h2>
@@ -183,7 +271,10 @@
   Daten verarbeite, etwa Ihre E-Mails, haben Sie darüber hinaus das Recht auf Auskunft, Berichtigung, Löschung,
   Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch (Art. 15 bis 21 DSGVO). Dafür genügt eine
   E-Mail an <a href="mailto:hankanton.apps@gmx.de">hankanton.apps@gmx.de</a>. Die Daten in Ihrer iCloud verwalten
-  Sie selbst in der App und in den iOS-Einstellungen; für iCloud selbst ist Apple Ihr Ansprechpartner.
+  Sie selbst in der App und in den iOS-Einstellungen; für iCloud selbst ist Apple Ihr Ansprechpartner. Die Daten
+  im Lerntaler-Briefkasten (Android) löschen Sie mit „Familienkonto löschen“; weil ich die Inhalte nicht lesen kann,
+  kann ich bei einer Auskunft nur die technischen Daten aus Abschnitt 4a nennen. Die Inhalte haben Sie auf Ihren
+  Geräten und können sie dort exportieren.
   </p>
   <div class="card">
     <p><strong>Widerspruchsrecht.</strong> Soweit ich Daten auf Grundlage berechtigter Interessen verarbeite (Art. 6
@@ -199,7 +290,7 @@
   <h2 id="kinder">11. Für Kinder erklärt</h2>
   <p>In Lerntaler stehen dein Name oder Spitzname, deine Aufgaben, deine Taler und deine Wünsche. Das sehen nur deine
   Familie und die Geräte, die deine Eltern verbunden haben. Sind mehrere Geräte verbunden, liegt alles in der iCloud
-  deiner Eltern. Niemand sonst kann dir hier schreiben, und es gibt keine Werbung. Fotos sind freiwillig. Sie werden
+  deiner Eltern oder, auf Android, verschlüsselt im Lerntaler-Briefkasten, den nur eure Familiengeräte lesen können. Niemand sonst kann dir hier schreiben, und es gibt keine Werbung. Fotos sind freiwillig. Sie werden
   so verschlüsselt, dass nur eure Familiengeräte sie zeigen können. Wenn du etwas nicht möchtest oder eine Frage
   hast, sag es deinen Eltern – sie können alles ändern oder löschen.</p>
 
