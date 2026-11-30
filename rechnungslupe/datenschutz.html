@@ -16,8 +16,8 @@
 </header>
 <main>
   <h1>Datenschutzerklärung</h1>
-  <p class="muted">für die App „Rechnungslupe: E-Rechnung“ (iPhone, iPad, Mac) und diese Webseite ·
-  Stand: <!-- STAND -->14. Oktober 2026</p>
+  <p class="muted">für die App „Rechnungslupe: E-Rechnung“ (iPhone, iPad, Mac und Android) und diese Webseite ·
+  Stand: <!-- STAND -->30. November 2026</p>
 
   <div class="card">
     <p><strong>Kurz gesagt:</strong> Die App verarbeitet Ihre Rechnungen ausschließlich auf Ihrem Gerät. Ich
@@ -25,7 +25,8 @@
     keine Werbung, kein Tracking und keine Analyse-Dienste. Die App selbst baut keine Netzwerkverbindung auf.
     Ab Version 1.1 gibt es zwei Ausnahmen, die nur greifen, wenn Sie sie nutzen: den Kauf von „Rechnungslupe Pro“
     über den App Store und den optionalen Abgleich Ihres Archivs über Ihr eigenes iCloud. Beides läuft über Dienste
-    von Apple; ich erhalte dabei weder Rechnungen noch Daten über Sie.</p>
+    von Apple; ich erhalte dabei weder Rechnungen noch Daten über Sie. Auf Android fordert die App nicht einmal die
+    Berechtigung für den Internetzugriff an.</p>
   </div>
 
   <h2>1. Verantwortlicher</h2>
@@ -40,11 +41,14 @@
   <h2>2. Verarbeitung in der App</h2>
 
   <h3>Rechnungen, die Sie öffnen</h3>
-  <p>Wenn Sie eine Rechnung öffnen (aus Mail, der Dateien-App, dem Finder oder über „Rechnung öffnen“), liest
+  <p>Wenn Sie eine Rechnung öffnen (aus Mail, Gmail, der Dateien-App, dem Finder oder über „Rechnung öffnen“), liest
   die App die Datei, um sie anzuzeigen und auf Rechen- und Formfehler zu prüfen (Plausibilitätsprüfung). Das
   geschieht ausschließlich auf Ihrem Gerät. Die Datei wird nicht übertragen und nicht verändert. Die App speichert
   Rechnungen nur, wenn Sie sie selbst ins Archiv legen (siehe unten). Kopien, die das Betriebssystem beim Öffnen aus einer anderen App im Speicherbereich der App ablegt, löscht
   die App wieder.</p>
+  <p>Auf Android liest die App die Datei direkt aus der App, aus der Sie sie öffnen, in den Arbeitsspeicher.
+  Dateien zum Weitergeben (PDF, Original) und für die PDF-Ansicht legt sie nur vorübergehend im Zwischenspeicher
+  der App ab und löscht sie, wenn Sie die Rechnung schließen.</p>
 
   <h3>PDF-Export, Prüfbericht und Paket für die Steuerberatung</h3>
   <p>Das PDF der Ansicht, der Prüfbericht und das ZIP-Paket für die Steuerberatung (die beiden letzten ab Version
@@ -78,7 +82,7 @@
   <p>Die App speichert auf Ihrem Gerät:</p>
   <ul>
     <li>Ihre Anzeige-Einstellung, ob die Nummern der Rechnungsfelder (BT-Nummern) angezeigt werden;</li>
-    <li>die Anzahl der erfolgreich geöffneten Rechnungen und die App-Version, in der zuletzt um eine Bewertung
+    <li>auf iPhone, iPad und Mac: die Anzahl der erfolgreich geöffneten Rechnungen und die App-Version, in der zuletzt um eine Bewertung
       gebeten wurde – ohne Rechnungsinhalte. Damit fragt die App frühestens nach der dritten Rechnung und
       höchstens einmal je Version, ob Sie sie bewerten möchten;</li>
     <li>ab Version 1.1: ob „Rechnungslupe Pro“ freigeschaltet ist, ob der iCloud-Abgleich eingeschaltet ist, und
@@ -88,13 +92,15 @@
   (gekürzte Prüfsummen und Anzahlen, keine Rechnungsinhalte oder Notizen). Das Protokoll verlässt das Gerät nicht
   von sich aus.</p>
   <p>Diese Angaben verlassen Ihr Gerät nicht, außer als Teil Ihrer eigenen Gerätebackups. Sie werden gelöscht,
-  wenn Sie die App löschen.</p>
+  wenn Sie die App löschen. Auf Android sind sie auch von der Systemsicherung und vom Umzug auf ein neues Gerät
+  ausgenommen.</p>
 
   <h3>Bewertungsdialog</h3>
-  <p>Der Dialog zur Bewertung ist ein Dialog des Betriebssystems. Ob er erscheint, entscheidet Apple. Eine
-  Bewertung, die Sie abgeben, geht an Apple und wird im App Store veröffentlicht.</p>
+  <p>Auf iPhone, iPad und Mac ist der Dialog zur Bewertung ein Dialog des Betriebssystems. Ob er erscheint,
+  entscheidet Apple. Eine Bewertung, die Sie abgeben, geht an Apple und wird im App Store veröffentlicht. Die
+  Android-Version fragt nicht nach einer Bewertung.</p>
 
-  <h2>3. App Store und Apple</h2>
+  <h2>3. App Store und Apple (iPhone, iPad, Mac)</h2>
   <p>Die App wird über den App Store von Apple vertrieben. Für Download, Updates und Käufe verarbeitet Apple
   Daten in eigener Verantwortung; es gilt die <a href="https://www.apple.com/de/legal/privacy/">Datenschutzrichtlinie
   von Apple</a>. Von Apple erhalte ich nur zusammengefasste Zahlen, etwa zu Downloads und Verkäufen, aber keine
@@ -109,7 +115,19 @@
   Weitergabe jederzeit in den Einstellungen unter „Datenschutz &amp; Sicherheit“ → „Analyse &amp; Verbesserungen“
   abschalten.</p>
 
-  <h2 id="kontakt">4. Kontakt per E-Mail</h2>
+  <h2 id="google-play">4. Google Play und Google (Android)</h2>
+  <p>Die Android-Version wird über Google Play vertrieben. Für Download und Updates verarbeitet Google Daten in
+  eigener Verantwortung; es gilt die <a href="https://policies.google.com/privacy?hl=de">Datenschutzerklärung von
+  Google</a>. Von Google erhalte ich nur zusammengefasste Zahlen, etwa zu Installationen, aber keine Namen oder
+  Kontaktdaten.</p>
+  <p>Wenn Sie auf Ihrem Gerät erlaubt haben, Nutzungs- und Diagnosedaten an Google zu senden, stellt Google mir
+  Absturzberichte und zusammengefasste Statistiken zur Stabilität der App zur Verfügung. Diese enthalten keine
+  Rechnungsinhalte; ich kann sie keiner Person zuordnen. Ich nutze sie nur, um Fehler zu beheben. Die Einstellung
+  finden Sie je nach Gerät unter „Einstellungen“ → „Google“ → „Nutzung &amp; Diagnose“.</p>
+  <p>Die Android-Version enthält keine Bibliotheken von Google Play oder anderen Anbietern, die Daten erheben, und
+  fordert keine Berechtigung für den Internetzugriff an.</p>
+
+  <h2 id="kontakt">5. Kontakt per E-Mail</h2>
   <p>Wenn Sie mir eine E-Mail schreiben, verarbeite ich Ihre E-Mail-Adresse, Ihren Namen (falls angegeben), den
   Inhalt der Nachricht und mitgesendete Dateien, um Ihre Anfrage zu beantworten. Rechtsgrundlage ist
   Art. 6 Abs. 1 lit. b DSGVO, soweit es um die Nutzung der App geht, sonst Art. 6 Abs. 1 lit. f DSGVO (berechtigtes
@@ -123,7 +141,7 @@
   Aufbewahrungspflichten stehen dem entgegen. Die E-Mails liegen beim E-Mail-Anbieter GMX
   (1&amp;1 Mail &amp; Media GmbH, Deutschland).</p>
 
-  <h2>5. Diese Webseite</h2>
+  <h2>6. Diese Webseite</h2>
   <p>Diese Webseite wird über GitHub Pages bereitgestellt, einen Dienst der GitHub, Inc., 88 Colin P. Kelly Jr.
   Street, San Francisco, CA 94107, USA. Beim Aufruf verarbeitet GitHub technisch notwendige Daten wie Ihre
   IP-Adresse, Datum und Uhrzeit des Aufrufs und die abgerufene Seite, um die Seite auszuliefern und den Dienst
@@ -135,7 +153,7 @@
   <p>Die Webseite setzt keine Cookies, verwendet keine Analyse- oder Tracking-Dienste und lädt keine Inhalte von
   anderen Servern (auch keine Schriften).</p>
 
-  <h2>6. Ihre Rechte</h2>
+  <h2>7. Ihre Rechte</h2>
   <p>Sie haben das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung
   der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch gegen Verarbeitungen auf Grundlage
   von Art. 6 Abs. 1 lit. f DSGVO (Art. 21). Wenden Sie sich dazu an die oben genannte E-Mail-Adresse. Außerdem
@@ -144,7 +162,7 @@
   <p>Daten aus der App selbst kann ich weder beauskunften noch löschen, weil ich sie nicht erhalte; sie liegen nur
   auf Ihren Geräten und – wenn Sie den Abgleich nutzen – in Ihrem iCloud.</p>
 
-  <h2>7. Änderungen</h2>
+  <h2>8. Änderungen</h2>
   <p>Ich passe diese Erklärung an, wenn sich die App ändert. Es gilt die jeweils hier veröffentlichte Fassung.</p>
 </main>
 <footer class="site">
