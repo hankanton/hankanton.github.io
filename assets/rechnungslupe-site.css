@@ -1,5 +1,9 @@
 /* Rechnungslupe – Ergänzungen zum gemeinsamen Stylesheet site.css (das unverändert bleibt).
    Keine externen Schriften, kein JavaScript, keine Cookies. */
+/* Seitenbreite: Das öffentliche site.css (gemeinsam mit Lerntaler) begrenzt main und header.site seit Ende
+   November 2026 nicht mehr; deshalb hier für die Rechnungslupe-Seiten. */
+main, header.site { max-width: 720px; margin-left: auto; margin-right: auto; padding-left: 16px; padding-right: 16px; }
+
 :root {
   --rl-tile: var(--surface);
   --rl-radius: 16px;
