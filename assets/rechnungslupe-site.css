@@ -1,0 +1,91 @@
+/* Rechnungslupe – Ergänzungen zum gemeinsamen Stylesheet site.css (das unverändert bleibt).
+   Keine externen Schriften, kein JavaScript, keine Cookies. */
+:root {
+  --rl-tile: var(--surface);
+  --rl-radius: 16px;
+}
+
+/* Kopfbereich */
+.rl-hero { text-align: center; margin: 40px 0 8px; }
+.rl-hero > img.rl-icon {
+  width: 112px; height: 112px; border-radius: 25px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.12);
+}
+.rl-hero h1 { font-size: 34px; margin: 18px 0 8px; }
+.rl-hero .lead { max-width: 34em; margin: 0 auto; }
+
+/* Store-Badges: offizielle Grafiken, unverändert. Sichtbare Höhe beider Badges ca. 48 px (Mindestgröße
+   App Store 40 px), Abstand mindestens ein Viertel der Badge-Höhe. Die Google-Grafik hat oben und unten
+   einen eigenen transparenten Rand (29 von 250 px), deshalb ist sie insgesamt höher. */
+.rl-stores {
+  display: flex; flex-wrap: wrap; justify-content: center; align-items: center;
+  gap: 12px 16px; margin: 26px 0 6px;
+}
+.rl-stores a { display: block; line-height: 0; border-radius: 8px; }
+.rl-stores a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.rl-stores img.rl-appstore { height: 48px; width: auto; }
+.rl-stores img.rl-googleplay { height: 63px; width: auto; margin: -7px 0; }
+.rl-platforms { text-align: center; color: var(--muted); font-size: 15px; margin: 10px 0 0; }
+
+/* Einleitung */
+.rl-intro { margin: 36px 0 0; }
+
+/* Funktionskacheln */
+.rl-features {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px;
+  margin: 24px 0 8px; padding: 0; list-style: none;
+}
+.rl-features li {
+  background: var(--rl-tile); border: 1px solid var(--line); border-radius: var(--rl-radius);
+  padding: 16px 16px 14px; margin: 0;
+}
+.rl-features h2 { font-size: 17px; margin: 0 0 4px; }
+.rl-features p { font-size: 15px; color: var(--muted); margin: 0; }
+.rl-features .rl-symbol {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 32px; height: 32px; border-radius: 9px; margin-bottom: 8px;
+  background: var(--accent); color: var(--bg);
+}
+.rl-features .rl-symbol svg { width: 18px; height: 18px; }
+
+/* Hilfe als aufklappbare Fragen (ohne JavaScript) */
+.rl-section { margin-top: 48px; }
+.rl-section > h2 { font-size: 24px; margin: 0 0 4px; }
+.rl-group { font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em;
+  color: var(--muted); margin: 26px 0 8px; }
+.rl-faq { border: 1px solid var(--line); border-radius: var(--rl-radius); overflow: hidden; }
+.rl-faq details + details { border-top: 1px solid var(--line); }
+.rl-faq summary {
+  cursor: pointer; list-style: none; padding: 13px 44px 13px 16px; position: relative; font-weight: 600;
+}
+.rl-faq summary::-webkit-details-marker { display: none; }
+.rl-faq summary::after {
+  content: ""; position: absolute; right: 18px; top: 50%; width: 8px; height: 8px; margin-top: -6px;
+  border-right: 2px solid var(--muted); border-bottom: 2px solid var(--muted); transform: rotate(45deg);
+  transition: transform 0.15s ease;
+}
+.rl-faq details[open] summary::after { transform: rotate(-135deg); margin-top: -2px; }
+.rl-faq summary:hover { color: var(--accent); }
+.rl-faq summary:focus-visible { outline: 3px solid var(--accent); outline-offset: -3px; }
+.rl-faq .rl-answer { padding: 0 16px 14px; }
+.rl-faq .rl-answer > :last-child { margin-bottom: 0; }
+@media (prefers-reduced-motion: reduce) { .rl-faq summary::after { transition: none; } }
+
+/* Kontakt */
+.rl-contact { background: var(--surface); border-radius: var(--rl-radius); padding: 18px 20px; margin-top: 12px; }
+.rl-contact > :last-child { margin-bottom: 0; }
+.rl-contact .notice { margin-bottom: 0; }
+
+/* Markenhinweise im Fuß */
+.rl-legal { font-size: 12px; color: var(--muted); margin: 14px 0 0; }
+
+@media (max-width: 640px) {
+  .rl-features { grid-template-columns: 1fr; }
+}
+@media (max-width: 480px) {
+  .rl-hero { margin-top: 28px; }
+  .rl-hero > img.rl-icon { width: 88px; height: 88px; border-radius: 20px; }
+  .rl-hero h1 { font-size: 28px; }
+}
+
+.rl-nowrap { white-space: nowrap; }
